@@ -1,8 +1,9 @@
+
 <?php
-// Koneksi ke database ruang_tanam (default XAMPP / Laragon)
+// Koneksi ke database ruang_tanam
 $host = "localhost";
 $user = "root";
-$pass = "";             // kosong kalau pakai XAMPP default
+$pass = "";
 $db   = "ruang_tanam";
 
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);

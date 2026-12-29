@@ -82,9 +82,7 @@ class PdfLaporan
         $r = hexdec(substr($hex, 0, 2)) / 255;
         $g = hexdec(substr($hex, 2, 2)) / 255;
         $b = hexdec(substr($hex, 4, 2)) / 255;
-        // Hitam putih: latar yang terang jadi putih, teks dan garis jadi hitam
-        $v = ($isi && ($r + $g + $b) / 3 > 0.75) ? 1 : 0;
-        return sprintf('%.3F %.3F %.3F %s ', $v, $v, $v, $isi ? 'rg' : 'RG');
+        return sprintf('%.3F %.3F %.3F %s ', $r, $g, $b, $isi ? 'rg' : 'RG');
     }
     public function teks($x, $yAtas, $s, $ukuran = 10, $tebal = false, $warna = '#222222', $rata = 'kiri', $lebar = 0)
     {
